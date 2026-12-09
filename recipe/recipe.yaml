@@ -1,5 +1,5 @@
 context:
-  version: "1.1.2"
+  version: "1.2.0"
 
 package:
   name: mcreweight
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/m/mcreweight/mcreweight-${{ version }}.tar.gz
-    sha256: a88cdc6e88fa6f008229c4bb1f604ae7ec0fcceb3dc6e0466f0eb9fe125122f4
+    sha256: c57f01e846fed476c0403128f1e175f022a6bae224d73a7feed1ad414255a81c
 
 build:
   number: 0
